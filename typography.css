@@ -1,0 +1,66 @@
+/* --- PRE-DEFINED HEX CODE PALETTE MATRIX --- */
+:root {
+  /* Core Canvas Shades */
+  --bg-main: #0a0e17;          /* Ultra-dark workspace background base */
+  --bg-card: #111827;          /* Sleek container/bento card depth layer */
+  --border-muted: #1f2937;     /* Clean UI alignment borders & grid lines */
+  
+  /* High-Contrast Interactive Accents */
+  --accent-glow: #3b82f6;      /* Electric Cyan-Blue active track highlight */
+  --accent-neon: #a855f7;      /* Vivid Purple AI agent indicator token */
+  
+  /* Status & Code Syntax Highlights (Matched to terminal screen) */
+  --syntax-key: #f43f5e;       /* Rose-pink code key strings */
+  --syntax-string: #10b981;    /* Emerald green success states & values */
+  --text-primary: #f3f4f6;     /* Crisp white text for main headers */
+  --text-muted: #9ca3af;       /* Soft neutral gray for subtitles & metadata */
+}
+/* ==========================================================================
+   NEXUSAI COMPONENT INTERFACE // TYPOGRAPHY MATRIX LAYER
+   ========================================================================== */
+
+/* 1. Core Font Rules & Weight Definitions */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap');
+
+:root {
+  /* Font Family Mappings */
+  --font-primary: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-mono: monospace;
+
+  /* Global Typographic Scale Configurations */
+  --text-xs: clamp(0.7rem, 1.5vw, 0.775rem);
+  --text-sm: clamp(0.8rem, 1.8vw, 0.875rem);
+  --text-base: clamp(0.9rem, 2vw, 1rem);
+  --text-lg: clamp(1.1rem, 2.5vw, 1.25rem);
+  --text-xl: clamp(1.8rem, 4vw, 2.25rem);
+  --text-hero: clamp(2.5rem, 6.5vw, 4.5rem);
+
+  /* Font Weight Standard Bounds */
+  --weight-normal: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+}
+
+/* 2. Global Text Anti-Aliasing Enforcements */
+body {
+  font-family: var(--font-primary);
+  font-size: var(--text-base);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 3. Base Heading Normalization Rules */
+h1, h2, h3, h4, .font-display-spec {
+  font-family: var(--font-display);
+  font-weight: var(--weight-bold);
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+.gradient-text {
+  background: linear-gradient(135deg, var(--text-main) 30%, var(--accent-glow) 100%);
+  -webkit-background-clip: text;
+  background-clip: text; /* ← Add this line to satisfy the linter */
+  -webkit-text-fill-color: transparent;
+}
